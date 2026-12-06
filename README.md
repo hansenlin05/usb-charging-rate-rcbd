@@ -53,9 +53,9 @@ Rscript scripts/analysis.R
 
 See [the analysis plan](docs/ANALYSIS_PLAN.md) for the model, degrees of freedom, planned contrasts, and assumption checks. See [the collection protocol](docs/DATA_COLLECTION.md) for device classification, treatment codes, and field definitions.
 
-The question and design notes are split into three short files. [Question and design](docs/QA_01_QUESTION_AND_DESIGN.md) covers the rationale, blocking, randomisation, draw class, station swap, and scope. [Analysis and results](docs/QA_02_ANALYSIS_AND_RESULTS.md) covers the model, ANOVA, effect estimates, contrasts, diagnostics, and interpretation. [Data and code](docs/QA_03_DATA_AND_CODE.md) covers data checks, the randomisation script, model code, contrast code, and reproducibility.
+The question and design notes are split into four short files. [Question and design](docs/QA_01_QUESTION_AND_DESIGN.md) covers the rationale, blocking, randomisation, draw class, station swap, and scope. [Analysis and results](docs/QA_02_ANALYSIS_AND_RESULTS.md) covers the model, ANOVA, effect estimates, contrasts, diagnostics, and interpretation. [Data and code](docs/QA_03_DATA_AND_CODE.md) covers data checks, the randomisation script, model code, contrast code, and reproducibility. [Measurement and data quality](docs/QA_04_MEASUREMENT_AND_DATA_QUALITY.md) covers the reading rule, retained slow runs, device state, uncontrolled variables, and how to describe a negative result.
 
-See [the proposal excerpt](docs/PROPOSAL_EXCERPT.md) for the original research question, treatment structure, response definition, design justification, and planned analysis.
+See [the proposal excerpt](docs/PROPOSAL_EXCERPT.md) for the original research question, treatment structure, response definition, design justification, and planned analysis. See [the glossary](docs/GLOSSARY.md) for plain definitions of design, measurement, and analysis terms. See [the device specifications note](docs/DEVICE_SPECS_AND_PD_MECHANISM.md) for published device facts and the 60 W USB-C PD mechanism. See [the code walkthrough](docs/CODE_WALKTHROUGH.md) for a section-by-section guide to the two scripts.
 
 ## Limitations
 
