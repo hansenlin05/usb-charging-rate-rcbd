@@ -47,11 +47,15 @@ Rscript scripts/analysis.R
 | `scripts/analysis.R` | ANOVA, means, contrasts, and diagnostics |
 | `outputs/tables/` | ANOVA, cell means, and planned contrasts |
 | `outputs/figures/` | residual, Q-Q, and interaction plots |
-| `docs/` | collection protocol and analysis plan |
+| `docs/` | collection protocol, analysis plan, proposal excerpt, and Q&A notes |
 
 ## Method notes
 
 See [the analysis plan](docs/ANALYSIS_PLAN.md) for the model, degrees of freedom, planned contrasts, and assumption checks. See [the collection protocol](docs/DATA_COLLECTION.md) for device classification, treatment codes, and field definitions.
+
+The question and design notes are split into three short files. [Question and design](docs/QA_01_QUESTION_AND_DESIGN.md) covers the rationale, blocking, randomisation, draw class, station swap, and scope. [Analysis and results](docs/QA_02_ANALYSIS_AND_RESULTS.md) covers the model, ANOVA, effect estimates, contrasts, diagnostics, and interpretation. [Data and code](docs/QA_03_DATA_AND_CODE.md) covers data checks, the randomisation script, model code, contrast code, and reproducibility.
+
+See [the proposal excerpt](docs/PROPOSAL_EXCERPT.md) for the original research question, treatment structure, response definition, design justification, and planned analysis.
 
 ## Limitations
 
